@@ -1,0 +1,7 @@
+# Kameradan kaydedilen fotoğraflar kişisel veridir, depoya girmez
+cekilenler/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.venv/
